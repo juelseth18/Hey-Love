@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background: pink;
+            padding-top: 80px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            border-radius: 8px;
+            border: none;
+        }
+        .yes {
+            background: green;
+            color: white;
+        }
+        .no {
+            background: red;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Hey! Will you be mine forever? ❤️</h2>
+
+<button class="yes" onclick="yesClick()">Yes</button>
+<button class="no" onclick="alert('Think again 😉')">No</button>
+
+<p id="result"></p>
+
+<script>
+function yesClick() {
+    document.getElementById("result").innerHTML =
+    "🌹<br><br><b>I Love You Darling ❤️</b>";
+}
+</script>
+
+</body>
+</html>
